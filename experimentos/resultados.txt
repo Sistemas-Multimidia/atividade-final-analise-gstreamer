@@ -1,0 +1,30 @@
+## 1.1 Local sem compressão
+raw_320x240_25 | rendered: 248, dropped: 0, current: 24.98, average: 25.06 | CPU_PCT=2%
+raw_640x360_25 | rendered: 248, dropped: 0, current: 24.88, average: 25.05 | CPU_PCT=6%
+raw_1280x720_25 | rendered: 247, dropped: 0, current: 25.05, average: 25.03 | CPU_PCT=20%
+raw_640x360_15 | rendered: 145, dropped: 0, current: 15.02, average: 15.07 | CPU_PCT=4%
+raw_640x360_30 | rendered: 294, dropped: 0, current: 29.87, average: 30.04 | CPU_PCT=8%
+raw_640x360_25_overlay | rendered: 248, dropped: 0, current: 24.82, average: 25.05 | CPU_PCT=8%
+## 1.2 Local com H.264 (uma variável por vez; base 640x360@25, 500 kbps, ultrafast)
+h264_base | rendered: 248, dropped: 0, current: 24.66, average: 25.09 | CPU_PCT=30%
+h264_bitrate200 | rendered: 248, dropped: 0, current: 25.02, average: 25.05 | CPU_PCT=30%
+h264_bitrate1500 | rendered: 247, dropped: 0, current: 25.01, average: 25.05 | CPU_PCT=28%
+h264_preset_fast | rendered: 248, dropped: 0, current: 25.33, average: 25.08 | CPU_PCT=42%
+h264_preset_medium | rendered: 248, dropped: 0, current: 25.04, average: 25.05 | CPU_PCT=46%
+h264_fps15 | rendered: 145, dropped: 0, current: 14.99, average: 15.09 | CPU_PCT=17%
+h264_fps30 | rendered: 296, dropped: 0, current: 29.97, average: 30.06 | CPU_PCT=32%
+h264_320x240 | rendered: 248, dropped: 0, current: 24.80, average: 25.06 | CPU_PCT=12%
+h264_1280x720 | rendered: 248, dropped: 0, current: 24.86, average: 25.10 | CPU_PCT=73%
+h264_720p_medium_1500 | rendered: 293, dropped: 0, current: 30.72, average: 29.89 | CPU_PCT=143%
+## 1.2b Latência fonte->sink (GST_TRACERS=latency)
+latencia_zerolatency | média fonte->sink: 2.5 ms (250 amostras)
+latencia_sem_tune | média fonte->sink: 440.6 ms (250 amostras)
+## 1.3 MPEG-TS/UDP via localhost
+udp_original_simultaneo_rx | rendered: 198, dropped: 0, current: 23.30, average: 21.89 | CPU_PCT=6%
+udp_original_simultaneo_tx |  | CPU_PCT=22%
+udp_original_rxdepois_rx | rendered: 41, dropped: 0, current: 25.03, average: 17.29 | CPU_PCT=2%
+udp_original_rxdepois_tx |  | CPU_PCT=21%
+udp_modificada_simultaneo_rx | rendered: 186, dropped: 0, current: 23.56, average: 21.95 | CPU_PCT=6%
+udp_modificada_simultaneo_tx |  | CPU_PCT=21%
+udp_modificada_rxdepois_rx | rendered: 186, dropped: 0, current: 23.58, average: 21.98 | CPU_PCT=7%
+udp_modificada_rxdepois_tx |  | CPU_PCT=23%

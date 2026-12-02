@@ -1,0 +1,52 @@
+# ---------- CLion / JetBrains ----------
+.idea/
+cmake-build-*/
+*.iml
+
+# ---------- Visual Studio / VS Code ----------
+.vs/
+out/
+build/
+CMakeUserPresets.json
+*.user
+*.suo
+*.vcxproj.filters
+.vscode/
+
+# ---------- Artefatos do CMake (build in-source acidental) ----------
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CTestTestfile.cmake
+Makefile
+compile_commands.json
+_deps/
+
+# ---------- Executáveis e binários compilados ----------
+/transmissor
+/receptor
+/servidor
+/cliente
+/pipeline_atividade2_a
+/pipeline_atividade2_b
+/flashback_pipeline
+*.exe
+*.pdb
+*.ilk
+*.obj
+*.o
+*.a
+*.so
+*.dll
+*.out
+
+# ---------- Logs e temporários ----------
+*.log
+*~
+*.swp
+
+# ---------- Mídia pesada (evita commit acidental) ----------
+*.webm
+*.mp4
+*.mkv
+*.avi

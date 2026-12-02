@@ -1,0 +1,2 @@
+vlc_original | SPS encontrado em 7.53 s | saída de vídeo aberta em 7.63 s
+vlc_modificada | SPS encontrado em 1.08 s | saída de vídeo aberta em 1.13 s

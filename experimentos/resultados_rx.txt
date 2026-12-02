@@ -1,0 +1,5 @@
+rxvar_original | rendered: 186, dropped: 0, current: 23.41, average: 21.86 | CPU_PCT=6%
+rxvar_com_queue | rendered: 223, dropped: 0, current: 25.01, average: 23.09 | CPU_PCT=8%
+rxvar_sync_false | rendered: 212, dropped: 0, current: 24.82, average: 25.09 | CPU_PCT=8%
+rxvar_tsdemux_latency0 | rendered: 220, dropped: 0, current: 24.99, average: 24.89 | CPU_PCT=7%
+rxvar_sem_queue_qos_off | rendered: 186, dropped: 0, current: 23.54, average: 21.86 | CPU_PCT=7%

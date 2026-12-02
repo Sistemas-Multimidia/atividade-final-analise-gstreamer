@@ -1,0 +1,2 @@
+mpegtsmux sem alignment: 642 buffers, média 188 B, mín 188 B, máx 188 B, >1472 B: 0
+mpegtsmux alignment=7: 92 buffers, média 1316 B, mín 1316 B, máx 1316 B, >1472 B: 0

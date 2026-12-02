@@ -1,0 +1,12 @@
+Experimento              |FPS     |CPU     |FLUIDEZ/obs.
+                         |        |        |
+Local sem compressão     |60      |2-3%    |Manteve constante 60 FPS. 4000 Renderizados 2 dropados     
+Local com H.264          |60      |3-5%    |Manteve constante 60 FPS. 6000 Renderizados 1 dropados  
+UDP via localhost        |60      |INDISP. |Manteve conexão e reprodução constante com 60 FPS
+UDP entre dispositivos*  |60      |INDISP. |Por conta de problemas na rede, a conexão e reprodução não era constante. Quando conectava, funcionava com 15 FPS mas com 60 FPS travava
+Pipeline modificada      |60      |INDISP. |Por conta de problemas na rede, a conexão e reprodução não era constante
+
+
+
+
+A degradação da reprodução ocorreu nas reproduções de UDP entre dispositivos (tanto no pipeline normal quanto no modificado). O motivo era externo à aplicação, tinha haver com a rede utilizada para conexão entre os dispositivos, então não foi possível dizer se a alteração de algumas propriedades melhorariam o desempenho

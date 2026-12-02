@@ -1,0 +1,12 @@
+FREDERICK VITORINO DE LIMA - 20211002801105
+
+ELIAS GABRIEL DA SILVA NUNES - 20212002800131
+
+MARCUS VINÍCIUS SANTOS DA SILVA - 20211002801130
+
+CONAN JOÃO CAMARGO - 20212002800379
+
+
+
+
+A branch "docs/diagrama-rede" no repositório disponibilizado contém o diagrama atualizado referente à atividade "Atividade - Streaming entre Dispositivos - GStreamer" do dia 18/11/2026
